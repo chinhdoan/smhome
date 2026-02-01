@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>Design Tool</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#home"> 
+		<img src="./assets/smart-pencs-logo.png" alt="Logo" class="navbar-logo" ><span class="navbar-logo-text">Smart Pencs</span> 
+	</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-lg-3">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+      </ul>
+
+      <div class="d-flex gap-2 ms-lg-3">
+        <button id="themeToggle" class="btn btn-theme btn-sm">🌙 Dark</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+
+
+<header id="home">
+  <div class="hero-center">
+    <h1>Great Web Design Tool</h1>
+    <p>Build beautiful websites faster</p>
+
+    <div class="hero-actions">
+      <button class="btn btn-primary">Try Free</button>
+      <button class="btn btn-outline-success">Go Pro</button>
+    </div>
+  </div>
+
+
+</header>
+
+<!-- ================= PRODUCTS ================= -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Products</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card" onclick="selectProduct(this)">
+          <img src="https://th.bing.com/th/id/OIP.egqDApfLtrHTol1nFgOB7gHaHa?w=199&h=188&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+          <h5>Web Builder</h5>
+          <p>Landing pages</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="product-card" onclick="selectProduct(this)">
+          <img src="https://th.bing.com/th/id/OIP.egqDApfLtrHTol1nFgOB7gHaHa?w=199&h=188&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+          <h5>AI Tool</h5>
+          <p>Automation</p>
+        </div>
+      </div>
+	
+      <div class="col-md-4"  >
+
+        <a class="product-card" onclick="selectProduct(this) ; window.open('https://youtube.com', '_blank')">
+          <img src="https://th.bing.com/th/id/OIP.-_AQc_TvMBH7b9vlppU67AHaEK?w=314&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+          <h5>English Test</h5>
+          <p>Online exams</p>
+        </div>
+      </a>
+    </div>
+	
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="py-5 section-muted">
+  <div class="container text-center">
+    <h2 class="mb-5">Build Faster</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="icon">⚙️</div>
+          <h5>Easy Setup</h5>
+          <p>No coding required</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="icon">🎬</div>
+          <h5>Media Ready</h5>
+          <p>Video & image support</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box">
+          <div class="icon">🖱️</div>
+          <h5>Modern UI</h5>
+          <p>Smooth effects</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Pricing</h2>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-3">
+        <div class="pricing-card">
+          <h6>STARTER</h6>
+          <h2>$19</h2>
+          <button class="btn btn-outline-primary w-100">Buy</button>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="pricing-card featured">
+          <h6>PRO</h6>
+          <h2>$119</h2>
+          <button class="btn btn-light w-100">Buy</button>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="pricing-card">
+          <h6>MASTER</h6>
+          <h2>$344</h2>
+          <button class="btn btn-outline-primary w-100">Buy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center py-4">
+  © 2026 Design Tool
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
